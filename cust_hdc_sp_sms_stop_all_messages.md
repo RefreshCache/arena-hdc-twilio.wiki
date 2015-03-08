@@ -1,4 +1,5 @@
-`CREATE PROC [dbo].[cust_hdc_sp_sms_stop_all_messages] (
+```sql
+CREATE PROC [dbo].[cust_hdc_sp_sms_stop_all_messages] (
     @FromNumber VARCHAR(20)
     ,@PossiblyFrom VARCHAR(200)
     ,@ToNumber VARCHAR(20)
@@ -18,4 +19,5 @@ BEGIN
     UPDATE core_person_phone SET sms_enabled = 0 WHERE '1' + phone_number_stripped = @FromNumber
     SET @OutStatus = 1
     SET @OutMessage = 'We will no longer receive text messages from this number. Send "start" to receive messages again.'
-END`
+END
+```
