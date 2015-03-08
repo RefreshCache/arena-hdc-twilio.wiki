@@ -1,10 +1,10 @@
 Samples
 =======
 
-[[cust\_hdc\_sp\_sms\_stop\_all\_messages]]
+[[cust_hdc_sp_sms_stop_all_messages]]
 
-[[cust\_hdc\_sp\_sms\_start]]
+[[cust_hdc_sp_sms_start]]
 
-[[cust\_hdc\_sp\_sms\_info]]
+[[cust_hdc_sp_sms_info]]
 
-[[cust\_ohc\_text\_autoreply\_MEET]]
+[[cust_ohc_text_autoreply_MEET]]
